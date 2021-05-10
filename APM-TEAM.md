@@ -2,7 +2,7 @@
 [APM Team Group mail](UPSAPMSupport@ups.com)
 
 ## APM Technical Contacts
-| Name | UPS Mail | Mobile |
+| Name | Mail ID | Mobile |
 | --- | --- | --- |
 | Srikanth Doddi | sdoddi@ups.com | +91-7448821187 |
 | Ajay Kumar Madduri | amadduri@ups.com | +91-9908908932 |
