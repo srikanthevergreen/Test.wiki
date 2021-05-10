@@ -11,6 +11,8 @@
 | Badampudi Satya Bharathi | sbadampudi@ups.com | +91-9063397996 |
 | Ripunjai Gurava | rgurava@ups.com | +91-9030019086 |
 | Rupinder Kaur | rupinderkaur@ups.com | +91-9650135454 |
+| Daxesh Desai | ddesai@ups.com | +1-2015800294|
+
 
 ## APM Team Group mail
 
