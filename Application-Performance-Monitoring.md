@@ -1,4 +1,4 @@
-![alt text](![Broadcom APM Logo](https://images.app.goo.gl/BZavuvahMT82fv616))
+(![Broadcom APM Logo](https://images.app.goo.gl/BZavuvahMT82fv616))
 
 ## UPS APM Team Technical Contacts
 
