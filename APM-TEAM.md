@@ -1,7 +1,5 @@
 ## Application Performance Monitoring
 APM Team Group mail
-```html
-```UPSAPMSupport@ups.com
 
 ## APM Technical Contacts
 | Name | Mail ID | Mobile |
